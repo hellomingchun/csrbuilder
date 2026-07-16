@@ -1,0 +1,8 @@
+_site/
+.quarto/
+*.html
+*.pdf
+/.quarto/
+_freeze/
+.jupyter_cache/
+libs/

@@ -1,0 +1,15 @@
+population:
+  - name: enrolled
+    label: "All Enrolled Participants"
+  - name: apat
+    label: "All Participants as Treated"
+  - name: itt
+    label: "Intention-to-Treat"
+
+parameter:
+  - name: any
+    label: "Any Adverse Event"
+  - name: rel
+    label: "Related Adverse Events"
+  - name: ser
+    label: "Serious Adverse Events"
